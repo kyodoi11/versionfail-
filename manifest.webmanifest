@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Project Blue Logic — Syllogimous v4",
+  "short_name": "Blue Logic",
+  "description": "Offline-capable relational reasoning and formal logic training.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./Start",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef4ff",
+  "theme_color": "#087cf0",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
